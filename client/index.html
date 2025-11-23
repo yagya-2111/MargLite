@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MargLite - Accounting & Billing</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="/styles/theme.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Navbar -->
+    <nav class="navbar">
+        <div class="navbar-left">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="6" fill="currentColor"/>
+                    <path d="M8 12H24M8 16H24M8 20H20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <span class="logo-text">MargLite</span>
+            </div>
+            <div class="nav-tabs">
+                <button class="nav-tab active" data-route="dashboard">Dashboard</button>
+                <button class="nav-tab" data-route="ledgers">Ledgers</button>
+                <button class="nav-tab" data-route="inventory">Inventory</button>
+                <button class="nav-tab" data-route="invoices">Invoices</button>
+                <button class="nav-tab" data-route="customers">Customers</button>
+                <button class="nav-tab" data-route="reports">Reports</button>
+                <button class="nav-tab" data-route="backup">Backup</button>
+            </div>
+        </div>
+        <div class="navbar-right">
+            <div class="search-container">
+                <input type="text" id="global-search" class="search-input" placeholder="Search... (Ctrl+F)">
+            </div>
+            <button class="icon-btn" id="theme-toggle" title="Toggle Dark Mode">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M10 3V1M10 19V17M17 10H19M1 10H3M15.657 4.343L17.071 2.929M2.929 17.071L4.343 15.657M15.657 15.657L17.071 17.071M2.929 2.929L4.343 4.343" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </button>
+            <button class="icon-btn" id="help-btn" title="Help (?)">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="2"/>
+                    <path d="M10 14V10M10 6H10.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="main-content" id="main-content">
+        <!-- Content will be dynamically loaded here -->
+    </main>
+
+    <!-- Modal Overlay -->
+    <div class="modal-overlay" id="modal-overlay"></div>
+
+    <!-- Help Modal -->
+    <div class="modal" id="help-modal">
+        <div class="modal-header">
+            <h2>Help & Keyboard Shortcuts</h2>
+            <button class="modal-close" data-modal="help-modal">&times;</button>
+        </div>
+        <div class="modal-body">
+            <h3>Keyboard Shortcuts</h3>
+            <ul class="shortcuts-list">
+                <li><kbd>Ctrl</kbd> + <kbd>N</kbd> - New Invoice</li>
+                <li><kbd>Ctrl</kbd> + <kbd>S</kbd> - Save current form/grid</li>
+                <li><kbd>Ctrl</kbd> + <kbd>F</kbd> - Focus search bar</li>
+                <li><kbd>Ctrl</kbd> + <kbd>K</kbd> - Open command palette</li>
+                <li><kbd>Esc</kbd> - Close modals</li>
+                <li><kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> - Navigate cells</li>
+                <li><kbd>Tab</kbd> / <kbd>Shift</kbd> + <kbd>Tab</kbd> - Move horizontally</li>
+                <li><kbd>Enter</kbd> - Edit cell / Confirm</li>
+            </ul>
+            <h3>Getting Started</h3>
+            <p>MargLite is a spreadsheet-style accounting application. All data is stored locally in your browser.</p>
+            <p>Start by adding customers, then inventory items, and create your first invoice!</p>
+        </div>
+    </div>
+
+    <!-- Command Palette -->
+    <div class="modal" id="command-palette">
+        <div class="modal-header">
+            <h2>Command Palette</h2>
+            <button class="modal-close" data-modal="command-palette">&times;</button>
+        </div>
+        <div class="modal-body">
+            <input type="text" class="command-input" placeholder="Type to search commands...">
+            <ul class="command-list" id="command-list">
+                <!-- Commands will be populated here -->
+            </ul>
+        </div>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div class="loading-spinner" id="loading-spinner">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="/js/app.js"></script>
+</body>
+</html>
+
