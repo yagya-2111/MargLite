@@ -1,5 +1,5 @@
 /**
- * Utility functions for MargLite
+ * Utility functions for Vyapaar Mitra
  */
 
 /**
@@ -248,14 +248,14 @@ export function validateGSTIN(gstin) {
  * Get theme from localStorage
  */
 export function getTheme() {
-    return localStorage.getItem('marglite_theme') || 'light';
+    return localStorage.getItem('vyapaar_mitra_theme') || 'light';
 }
 
 /**
  * Set theme
  */
 export function setTheme(theme) {
-    localStorage.setItem('marglite_theme', theme);
+    localStorage.setItem('vyapaar_mitra_theme', theme);
     document.body.setAttribute('data-theme', theme);
 }
 

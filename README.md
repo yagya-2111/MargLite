@@ -1,4 +1,4 @@
-# MargLite
+# Vyapaar Mitra
 
 A modern, spreadsheet-style accounting & billing web application built with vanilla JavaScript, HTML, CSS, and Node.js/Express.
 
@@ -54,7 +54,7 @@ npm start
 ## Project Structure
 
 ```
-MargLite/
+Vyapaar Mitra/
 ├── client/
 │   ├── index.html          # Main HTML file
 │   ├── styles/

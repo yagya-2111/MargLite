@@ -141,5 +141,5 @@ document.getElementById('global-search')?.addEventListener('input', (e) => {
 window.router = router;
 
 // Initialize app
-console.log('MargLite initialized');
+console.log('Vyapaar Mitra initialized');
 

@@ -1,5 +1,5 @@
 /**
- * Simple router for MargLite
+ * Simple router for Vyapaar Mitra
  */
 
 import { showLoading, hideLoading } from './utils.js';

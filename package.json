@@ -1,5 +1,5 @@
 {
-  "name": "marglite",
+  "name": "vyapaar-mitra",
   "version": "1.0.0",
   "description": "A MARG-type accounting & billing web application",
   "main": "server/server.js",

@@ -1,9 +1,9 @@
 /**
- * LocalStorage wrapper for MargLite data
+ * LocalStorage wrapper for Vyapaar Mitra data
  * Handles all data persistence with versioning
  */
 
-const STORAGE_KEY = 'marglite_data_v1';
+const STORAGE_KEY = 'vyapaar_mitra_data_v1';
 const CURRENT_VERSION = 1;
 
 class Storage {

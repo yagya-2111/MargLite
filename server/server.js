@@ -1,5 +1,5 @@
 /**
- * Express server for MargLite
+ * Express server for Vyapaar Mitra
  * Serves static files and handles PDF generation
  */
 
@@ -38,7 +38,7 @@ app.post('/api/export', (req, res) => {
         const jsonString = JSON.stringify(data, null, 2);
         
         res.setHeader('Content-Type', 'application/json');
-        res.setHeader('Content-Disposition', `attachment; filename="marglite_export_${new Date().toISOString().split('T')[0]}.json"`);
+        res.setHeader('Content-Disposition', `attachment; filename="vyapaar_mitra_export_${new Date().toISOString().split('T')[0]}.json"`);
         res.send(jsonString);
     } catch (error) {
         console.error('Export error:', error);
@@ -273,7 +273,7 @@ app.get('*', (req, res) => {
 
 // Start server
 app.listen(PORT, () => {
-    console.log(`MargLite server running on http://localhost:${PORT}`);
+    console.log(`Vyapaar Mitra server running on http://localhost:${PORT}`);
     console.log(`Environment: ${process.env.NODE_ENV || 'development'}`);
 });
 

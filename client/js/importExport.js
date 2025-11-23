@@ -72,7 +72,7 @@ window.exportAllData = function(format) {
     
     if (format === 'json') {
         const json = storage.backupData();
-        downloadFile(json, `marglite_backup_${new Date().toISOString().split('T')[0]}.json`, 'application/json');
+        downloadFile(json, `vyapaar_mitra_backup_${new Date().toISOString().split('T')[0]}.json`, 'application/json');
         showToast('Data exported as JSON', 'success');
     } else if (format === 'csv') {
         // Export each section as separate CSV
